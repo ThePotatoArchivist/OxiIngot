@@ -1,0 +1,44 @@
+{
+	"schemaVersion": 1,
+	"id": "oxiingot",
+	"version": "${version}",
+	"name": "OxiIngot",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/oxiingot/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"archives.tater.oxiingot.OxiIngot"
+		],
+		"client": [
+			"archives.tater.oxiingot.client.OxiIngotClient"
+		],
+		"fabric-datagen": [
+			{
+				"value": "archives.tater.oxiingot.datagen.OxiIngotDataGenerator",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		"oxiingot.mixins.json",
+		{
+			"config": "oxiingot.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
