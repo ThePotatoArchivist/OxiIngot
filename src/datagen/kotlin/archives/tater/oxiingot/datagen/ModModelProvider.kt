@@ -12,10 +12,10 @@ class ModModelProvider(output: FabricPackOutput) : FabricModelProvider(output) {
 
     override fun generateItemModels(itemModelGenerators: ItemModelGenerators) {
         OxiIngotModItems.COPPER_INGOT.forEachExceptBase {
-            itemModelGenerators.createFlatItemModel(it, ModelTemplates.FLAT_ITEM)
+            itemModelGenerators.generateFlatItem(it, ModelTemplates.FLAT_ITEM)
         }
         OxiIngotModItems.COPPER_NUGGET.forEachExceptBase {
-            itemModelGenerators.createFlatItemModel(it, ModelTemplates.FLAT_ITEM)
+            itemModelGenerators.generateFlatItem(it, ModelTemplates.FLAT_ITEM)
         }
     }
 }
