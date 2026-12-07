@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "oxiingot:exposed_copper_ingot"
+  ],
+  "result": {
+    "count": 9,
+    "id": "oxiingot:exposed_copper_nugget"
+  }
+}

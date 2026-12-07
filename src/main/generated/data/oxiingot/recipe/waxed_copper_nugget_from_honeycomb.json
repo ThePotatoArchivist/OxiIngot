@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "waxed_copper_nugget",
+  "ingredients": [
+    "minecraft:copper_nugget",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "oxiingot:waxed_copper_nugget"
+  }
+}

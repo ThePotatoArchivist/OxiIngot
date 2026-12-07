@@ -1,5 +1,6 @@
 {
   "type": "minecraft:crafting_shapeless",
+  "group": "waxed_exposed_copper_ingot",
   "ingredients": [
     "minecraft:waxed_exposed_copper"
   ],

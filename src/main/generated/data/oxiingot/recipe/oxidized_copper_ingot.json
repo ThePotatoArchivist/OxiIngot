@@ -1,5 +1,6 @@
 {
   "type": "minecraft:crafting_shapeless",
+  "group": "oxidized_copper_ingot",
   "ingredients": [
     "minecraft:oxidized_copper"
   ],

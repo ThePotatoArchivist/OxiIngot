@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "weathered_copper_ingot",
+  "key": {
+    "#": "oxiingot:weathered_copper_nugget"
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "id": "oxiingot:weathered_copper_ingot"
+  }
+}
