@@ -20,12 +20,6 @@
 		],
 		"client": [
 			"archives.tater.oxiingot.client.OxiIngotClient"
-		],
-		"fabric-datagen": [
-			{
-				"value": "archives.tater.oxiingot.datagen.OxiIngotDataGenerator",
-				"adapter": "kotlin"
-			}
 		]
 	},
 	"mixins": [

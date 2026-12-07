@@ -1,0 +1,17 @@
+{
+	"schemaVersion": 1,
+	"id": "oxiingot-datagen",
+	"version": "1.0.0",
+	"entrypoints": {
+		"fabric-datagen": [
+			{
+				"value": "archives.tater.oxiingot.datagen.OxiIngotDataGenerator",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"depends": {
+		"oxiingot": "*",
+		"fabric-language-kotlin": "*"
+	}
+}

@@ -28,7 +28,8 @@ loom {
 fabricApi {
 	configureDataGeneration {
 		client = true
-		modId = "oxiingot"
+		modId = "oxiingot-datagen"
+		createSourceSet = true
 	}
 }
 
