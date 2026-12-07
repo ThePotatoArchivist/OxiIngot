@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "farmersdelight"
+      ]
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "oxiingot:waxed_copper_nugget"
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "minecraft:copper_nugget"
+      }
+    }
+  ],
+  "sound": "minecraft:item.axe.wax_off",
+  "tool": {
+    "fabric:type": "fabric:any",
+    "ingredients": [
+      {
+        "fabric:type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      "#minecraft:axes"
+    ]
+  }
+}

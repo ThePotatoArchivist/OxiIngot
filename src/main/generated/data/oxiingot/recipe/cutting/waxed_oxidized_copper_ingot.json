@@ -1,0 +1,32 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "farmersdelight"
+      ]
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "oxiingot:waxed_oxidized_copper_ingot"
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "oxiingot:oxidized_copper_ingot"
+      }
+    }
+  ],
+  "sound": "minecraft:item.axe.wax_off",
+  "tool": {
+    "fabric:type": "fabric:any",
+    "ingredients": [
+      {
+        "fabric:type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      "#minecraft:axes"
+    ]
+  }
+}

@@ -14,6 +14,7 @@ object OxiIngotDataGenerator : DataGeneratorEntrypoint {
 
 			addProvider(::ModItemTagsProvider)
 			addProvider(::ModRecipeProvider)
+			addProvider(::ModFDRecipeProvider)
 		}
 	}
 }
