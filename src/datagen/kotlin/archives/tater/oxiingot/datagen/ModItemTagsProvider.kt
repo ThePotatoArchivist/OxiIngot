@@ -25,6 +25,9 @@ class ModItemTagsProvider(output: FabricPackOutput, registryLookupFuture: Comple
         tag(ItemTags.METAL_NUGGETS) {
             OxiIngotModItemIds.COPPER_NUGGET.forEachExceptBase { +it }
         }
+        tag(ItemTags.TRIM_MATERIALS) {
+            +OxiIngotModItemIds.COPPER_INGOT.waxed.unaffected
+        }
         tag(ConventionalItemTags.COPPER_INGOTS) {
             OxiIngotModItemIds.COPPER_INGOT.forEachExceptBase { +it }
         }
