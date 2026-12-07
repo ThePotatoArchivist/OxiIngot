@@ -16,13 +16,19 @@ class ModItemTagsProvider(output: FabricPackOutput, registryLookupFuture: Comple
     FabricTagsProvider.ItemTagsProvider(output, registryLookupFuture) {
 
     override fun addTags(registries: HolderLookup.Provider) {
+        tag(ItemTags.COPPER_TOOL_MATERIALS) {
+            OxiIngotModItemIds.COPPER_INGOT.forEachExceptBase { +it }
+        }
+        tag(ItemTags.REPAIRS_COPPER_ARMOR) {
+            OxiIngotModItemIds.COPPER_INGOT.forEachExceptBase { +it }
+        }
+        tag(ItemTags.METAL_NUGGETS) {
+            OxiIngotModItemIds.COPPER_NUGGET.forEachExceptBase { +it }
+        }
         tag(ConventionalItemTags.COPPER_INGOTS) {
             OxiIngotModItemIds.COPPER_INGOT.forEachExceptBase { +it }
         }
         tag(ConventionalItemTags.COPPER_NUGGETS) {
-            OxiIngotModItemIds.COPPER_NUGGET.forEachExceptBase { +it }
-        }
-        tag(ItemTags.METAL_NUGGETS) {
             OxiIngotModItemIds.COPPER_NUGGET.forEachExceptBase { +it }
         }
     }

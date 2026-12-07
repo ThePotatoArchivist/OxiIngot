@@ -1,0 +1,11 @@
+{
+  "values": [
+    "oxiingot:exposed_copper_ingot",
+    "oxiingot:weathered_copper_ingot",
+    "oxiingot:oxidized_copper_ingot",
+    "oxiingot:waxed_copper_ingot",
+    "oxiingot:waxed_exposed_copper_ingot",
+    "oxiingot:waxed_weathered_copper_ingot",
+    "oxiingot:waxed_oxidized_copper_ingot"
+  ]
+}

@@ -1,4 +1,6 @@
 // 26.3	-999999999-01-01T00:00:00	OxiIngot/Tags for minecraft:item
 72bd64f0b3b625332a9f95fc9b1b9d63cdd7b80e data/c/tags/item/ingots/copper.json
 41fe562261701bb72745f534b4bc5d7d58eeed82 data/c/tags/item/nuggets/copper.json
+72bd64f0b3b625332a9f95fc9b1b9d63cdd7b80e data/minecraft/tags/item/copper_tool_materials.json
 41fe562261701bb72745f534b4bc5d7d58eeed82 data/minecraft/tags/item/metal_nuggets.json
+72bd64f0b3b625332a9f95fc9b1b9d63cdd7b80e data/minecraft/tags/item/repairs_copper_armor.json

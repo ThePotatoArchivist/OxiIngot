@@ -4,11 +4,15 @@ import archives.tater.oxiingot.registry.OxiIngotModItems
 import archives.tater.oxiingot.util.WeatheringCopperCollectionUtil.zipApplyExceptBase
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider
+import net.fabricmc.fabric.api.tag.convention.v2.ConventionalItemTags
 import net.minecraft.advancements.Advancement
 import net.minecraft.core.HolderLookup
 import net.minecraft.data.recipes.*
 import net.minecraft.data.worldgen.BootstrapContext
+import net.minecraft.tags.TagKey
+import net.minecraft.world.item.Item
 import net.minecraft.world.item.Items
+import net.minecraft.world.item.crafting.Ingredient
 import net.minecraft.world.item.crafting.Recipe
 import net.minecraft.world.level.ItemLike
 import java.util.concurrent.CompletableFuture
@@ -99,7 +103,7 @@ class ModRecipeProvider(output: FabricPackOutput, registriesFuture: CompletableF
                     pattern("###")
 
                     define('#', ingot)
-                    define('X', Items.CHEST)
+                    define('X', ConventionalItemTags.WOODEN_CHESTS)
 
                     unlockedBy(chest)
                 }
@@ -152,10 +156,87 @@ class ModRecipeProvider(output: FabricPackOutput, registriesFuture: CompletableF
                     unlockedBy(Items.COPPER_TORCH)
                 }
             }
+
+            shaped(RecipeCategory.TOOLS, Items.BRUSH) {
+                pattern("X")
+                pattern("#")
+                pattern("I")
+
+                define('X', ConventionalItemTags.FEATHERS)
+                define('#', ConventionalItemTags.COPPER_INGOTS)
+                define('I', ConventionalItemTags.WOODEN_RODS)
+
+                unlockedBy(Items.COPPER_INGOT, ConventionalItemTags.COPPER_INGOTS)
+            }
+
+            shaped(RecipeCategory.TOOLS, Items.SPYGLASS) {
+                pattern("#")
+                pattern("X")
+                pattern("X")
+
+                define('#', ConventionalItemTags.AMETHYST_GEMS)
+                define('X', ConventionalItemTags.COPPER_INGOTS)
+
+                unlockedBy(Items.AMETHYST_SHARD, ConventionalItemTags.AMETHYST_GEMS)
+            }
+
+            shaped(RecipeCategory.COMBAT, Items.COPPER_HELMET) {
+                pattern("XXX")
+                pattern("X X")
+
+                define('X', ConventionalItemTags.COPPER_INGOTS)
+
+                unlockedBy(Items.COPPER_INGOT, ConventionalItemTags.COPPER_INGOTS)
+            }
+
+            shaped(RecipeCategory.COMBAT, Items.COPPER_CHESTPLATE) {
+                pattern("X X")
+                pattern("XXX")
+                pattern("XXX")
+
+                define('X', ConventionalItemTags.COPPER_INGOTS)
+
+                unlockedBy(Items.COPPER_INGOT, ConventionalItemTags.COPPER_INGOTS)
+            }
+
+            shaped(RecipeCategory.COMBAT, Items.COPPER_LEGGINGS) {
+                pattern("XXX")
+                pattern("X X")
+                pattern("X X")
+
+                define('X', ConventionalItemTags.COPPER_INGOTS)
+
+                unlockedBy(Items.COPPER_INGOT, ConventionalItemTags.COPPER_INGOTS)
+            }
+
+            shaped(RecipeCategory.COMBAT, Items.COPPER_BOOTS) {
+                pattern("X X")
+                pattern("X X")
+
+                define('X', ConventionalItemTags.COPPER_INGOTS)
+
+                unlockedBy(Items.COPPER_INGOT, ConventionalItemTags.COPPER_INGOTS)
+            }
+
+            shaped(RecipeCategory.DECORATIONS, Items.COPPER_TORCH, 4) {
+                pattern("C")
+                pattern("X")
+                pattern("#")
+
+                define('C', ConventionalItemTags.COPPER_NUGGETS)
+                define('X', Ingredient.of(Items.COAL, Items.CHARCOAL))
+                define('#', ConventionalItemTags.WOODEN_RODS)
+
+                unlockedBy(Items.COPPER_NUGGET, ConventionalItemTags.COPPER_NUGGETS)
+            }
         }
 
         fun RecipeBuilder.unlockedBy(item: ItemLike) {
             unlockedBy(getHasName(item), has(item))
+        }
+
+        fun RecipeBuilder.unlockedBy(nameItem: ItemLike, tag: TagKey<Item>) {
+            unlockedBy(getHasName(nameItem), has(tag))
         }
 
         fun shapeless(category: RecipeCategory, items: ItemLike, count: Int = 1, id: String? = null, init: ShapelessRecipeBuilder.() -> Unit) {

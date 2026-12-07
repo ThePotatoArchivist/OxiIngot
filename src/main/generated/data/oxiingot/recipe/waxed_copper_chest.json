@@ -2,7 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "key": {
     "#": "oxiingot:waxed_copper_ingot",
-    "X": "minecraft:chest"
+    "X": "#c:chests/wooden"
   },
   "pattern": [
     "###",
