@@ -12,14 +12,6 @@ import java.util.function.Function;
 public class WeatheringCopperCollectionUtil {
     private WeatheringCopperCollectionUtil() {}
 
-    public static <T> WeatheringCopperCollection<T> withBase(WeatheringCopperCollection<T> collection, T value) {
-        return new WeatheringCopperCollection<>(withBase(collection.weathering(), value), collection.waxed());
-    }
-
-    private static <T> ByState<T> withBase(ByState<T> byState, T value) {
-        return new ByState<>(value, byState.exposed(), byState.weathered(), byState.oxidized());
-    }
-
     public static <T> void forEachExceptBase(WeatheringCopperCollection<T> collection, Consumer<T> consumer) {
         forEachExceptBase(collection.weathering(), consumer);
         collection.waxed().forEach(consumer);
