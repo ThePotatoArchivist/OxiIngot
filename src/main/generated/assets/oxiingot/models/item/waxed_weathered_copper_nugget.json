@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "oxiingot:item/waxed_weathered_copper_nugget"
+  }
+}

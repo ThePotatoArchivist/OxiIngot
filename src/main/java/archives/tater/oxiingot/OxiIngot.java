@@ -1,5 +1,8 @@
 package archives.tater.oxiingot;
 
+import archives.tater.oxiingot.registry.OxiIngotModCreativeTabs;
+import archives.tater.oxiingot.registry.OxiIngotModItems;
+
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
@@ -14,7 +17,8 @@ public class OxiIngot implements ModInitializer {
 
     @Override
     public void onInitialize() {
-
+        OxiIngotModItems.init();
+        OxiIngotModCreativeTabs.init();
     }
 
     public static Identifier id(String path) {
