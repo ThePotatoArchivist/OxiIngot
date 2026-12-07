@@ -11,6 +11,8 @@ object OxiIngotDataGenerator : DataGeneratorEntrypoint {
 		with (fabricDataGenerator.createPack()) {
 			addProvider(::ModModelProvider)
 			addProvider(::ModLanguageProvider)
+
+			addProvider(::ModRecipeProvider)
 		}
 	}
 }

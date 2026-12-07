@@ -12,7 +12,3 @@ fun <T: Any, U: Any> WeatheringCopperCollection<T>.mapExceptBase(base: U, mapper
 fun <T: Any> WeatheringCopperCollection<T>.forEachExceptBase(consumer: Consumer<T>) {
     WeatheringCopperCollectionUtil.forEachExceptBase(this, consumer)
 }
-
-//fun <T: Any, U: Any> zipApplyExceptBase(first: WeatheringCopperCollection<T>, second: WeatheringCopperCollection<U>, consumer: BiConsumer<T, U>) {
-//    WeatheringCopperCollectionUtil
-//}

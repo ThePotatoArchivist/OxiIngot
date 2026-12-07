@@ -3,6 +3,8 @@ package archives.tater.oxiingot.util;
 import net.minecraft.world.level.block.WeatheringCopperCollection;
 import net.minecraft.world.level.block.WeatheringCopperCollection.ByState;
 
+import org.apache.commons.lang3.function.TriConsumer;
+
 import java.util.function.BiConsumer;
 import java.util.function.Consumer;
 import java.util.function.Function;
@@ -54,5 +56,21 @@ public class WeatheringCopperCollectionUtil {
         consumer.accept(first.exposed(), second.exposed());
         consumer.accept(first.weathered(), second.weathered());
         consumer.accept(first.oxidized(), second.oxidized());
+    }
+
+    public static <T, U, V> void zipApplyExceptBase(WeatheringCopperCollection<T> first, WeatheringCopperCollection<U> second, WeatheringCopperCollection<V> third, TriConsumer<T, U, V> consumer) {
+        zipApplyExceptBase(first.weathering(), second.weathering(), third.weathering(), consumer);
+        zipApply(first.waxed(), second.waxed(), third.waxed(), consumer);
+    }
+
+    private static <T, U, V> void zipApply(ByState<T> first, ByState<U> second, ByState<V> third, TriConsumer<T, U, V> consumer) {
+        consumer.accept(first.unaffected(), second.unaffected(), third.unaffected());
+        zipApplyExceptBase(first, second, third, consumer);
+    }
+
+    private static <T, U, V> void zipApplyExceptBase(ByState<T> first, ByState<U> second, ByState<V> third, TriConsumer<T, U, V> consumer) {
+        consumer.accept(first.exposed(), second.exposed(), third.exposed());
+        consumer.accept(first.weathered(), second.weathered(), third.weathered());
+        consumer.accept(first.oxidized(), second.oxidized(), third.oxidized());
     }
 }

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "I": "oxiingot:exposed_copper_ingot",
+    "N": "oxiingot:exposed_copper_nugget"
+  },
+  "pattern": [
+    "N",
+    "I",
+    "N"
+  ],
+  "result": {
+    "id": "minecraft:exposed_copper_chain"
+  }
+}
